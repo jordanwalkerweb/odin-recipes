@@ -1,0 +1,15 @@
+.recipe {
+    font-family: Georgia, Garamond, "Brush Script";
+    background-color: beige;
+    text-align: center;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+.list {
+    text-align: left;
+    color: brown;
+}
+.home {
+    padding-left: 400px;
+    padding-right: 400px;
+}
